@@ -1,0 +1,26 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.container .home {
+  display: flex;
+  flex-direction: row;
+  gap: 7px;
+  padding: 10px;
+  justify-content: space-between;
+  align-items: center;
+  margin: 30px;
+}
+
+.container .home .left span {
+  color: rgb(8, 146, 146);
+}
+
+.container .home .left h1{
+    margin-bottom: 20px;
+}
+
+.container .home .right img {
+    border-radius: 50px;
+}
